@@ -22,6 +22,7 @@ public class PlayerInput : MonoBehaviour
     protected bool m_Attack;
     protected bool m_Pause;
     protected bool m_ExternalInputBlocked;
+    public bool withKey = false;
 
     public Vector2 MoveInput
     {
